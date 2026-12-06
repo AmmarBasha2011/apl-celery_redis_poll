@@ -1,0 +1,20 @@
+{
+  "name": "celery_redis_poll",
+  "package": "celery-redis-poll",
+  "version": "1.0.0",
+  "title": "مكتبة celery_redis_poll — مكتبة celery_redis_poll_backend للغة APL للغة APL",
+  "description": "مكتبة celery_redis_poll_backend للغة APL. كلمات عربية للغة APL تلف حزمة celery_redis_poll_backend.",
+  "entry": "celery_redis_poll_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "celery-redis-poll"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "celery_redis_poll"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-celery_redis_poll"
+}
